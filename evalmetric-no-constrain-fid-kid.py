@@ -8,7 +8,7 @@ Our topology constraint generated 757 samples (numbered in evalmetric-topoconstr
 
 # Initialize a dictionary to store all FID and KID values
 metrics_dict = {}
-
+ 
 # Traverse all folders in the current directory
 for folder in os.listdir('./T'):
     if os.path.isdir('./T/' + folder) and '-' in folder:
